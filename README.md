@@ -8,7 +8,7 @@ A simple backend REST API built with ASP.NET Core 8, demonstrating CRUD operatio
 
 - **ASP.NET Core 8** — web API framework
 - **Entity Framework Core (InMemory)** — data access, in-memory database for simplicity
-- **Swagger / Scalar** — interactive API docs at `/swagger` in development
+- **Swagger (Swashbuckle)** — interactive API docs at `/swagger` in development
 - **xUnit** — unit tests
 
 ## Setup
