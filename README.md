@@ -69,3 +69,12 @@ dotnet test
 |--------|--------------------------------------------------|
 | 400    | Invalid input (id mismatch, bad price range)     |
 | 404    | Product not found                                |
+
+## Dependency updates
+
+Dependabot opens PRs weekly (minor and patch updates grouped). CI merges a patch
+or minor PR itself once the checks pass on that commit; major updates wait for a
+person. A PR that changes workflow files may also have to be merged by hand.
+
+Nothing is deployed from this repo. A `GITHUB_TOKEN` merge does not run the push
+build on `master`.
